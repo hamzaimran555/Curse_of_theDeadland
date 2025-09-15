@@ -1,0 +1,11 @@
+# Ignore Unity build / big asset files
+*.resS
+*.apk
+*.exe
+*.dll
+*.zip
+*.unitypackage
+
+# Ignore system files
+.DS_Store
+Thumbs.db
